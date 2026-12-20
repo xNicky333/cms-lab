@@ -1,0 +1,5 @@
+Strona główna z opiniami i strona sklepu: HTTP 200 po odtworzeniu
+6 produktów w odtworzonej bazie
+230	57.99000000
+231	21.60000000
+Czas od uruchomienia do weryfikacji: 38 s

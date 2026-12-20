@@ -1,0 +1,11 @@
+name	status	update	version	update_version	auto_update
+classic-honeypot-for-cf7	active	none	1.0.3		on
+contact-form-7	active	none	6.2.6		on
+create-block-theme	active	none	2.10.2		off
+limit-login-attempts-reloaded	active	none	3.4.13		on
+two-factor	active	none	0.17.0		on
+woocommerce	active	none	11.4.1		off
+wordpress-importer	active	none	0.9.7		off
+wp-mail-logging	active	none	1.17.1		off
+sky-lab	must-use	false			off
+sky-lab-mail	must-use	false			off

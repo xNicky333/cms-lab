@@ -1,0 +1,16 @@
+services:
+  wordpress:
+    environment:
+      SKY_SMTP_HOST: mailpit
+      SKY_SMTP_PORT: "1025"
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    ports:
+      - "127.0.0.1:8025:8025"
+    environment:
+      MP_DATABASE: /data/mailpit.db
+      MP_MAX_MESSAGES: "100"
+    volumes:
+      - sky_mail:/data
+volumes:
+  sky_mail:

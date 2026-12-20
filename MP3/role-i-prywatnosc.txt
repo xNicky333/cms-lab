@@ -1,0 +1,5 @@
+editor opcje=0 sklep=0 artykuły=1
+customer opcje=0 sklep=0 artykuły=0
+shop_manager opcje=0 sklep=1 artykuły=1
+Eksportery WordPress: 9
+Procedury kasowania danych: 7

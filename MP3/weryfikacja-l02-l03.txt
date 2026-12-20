@@ -1,0 +1,24 @@
+desktop {
+  headings: [ 'FPV zaczyna się od pierwszego lotu.' ],
+  reviews: [ 'Kamil', 'Dawid', 'Tomek' ],
+  overflow: false
+}
+mobile {
+  headings: [ 'FPV zaczyna się od pierwszego lotu.' ],
+  reviews: [ 'Kamil', 'Dawid', 'Tomek' ],
+  overflow: false
+}
+Tab [
+  [ 'your-name', true, 'solid' ],
+  [ 'your-email', true, 'solid' ],
+  [ 'your-message', true, 'solid' ],
+  [ 'Polityka prywatności', true, 'solid' ],
+  [ 'zgoda-rodo', true, 'solid' ],
+  [ '', true, 'solid' ]
+]
+Walidacja [
+  'Proszę wypełnić to pole.',
+  'Proszę wypełnić to pole.',
+  'Proszę wypełnić to pole.'
+]
+Aktualności 3

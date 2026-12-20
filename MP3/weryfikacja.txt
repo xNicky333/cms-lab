@@ -1,0 +1,5 @@
+230 brutto 57.99 VAT 4.99 dostawa VAT 2.99 Kurier
+231 brutto 21.60 VAT 1.6 dostawa VAT 0 Odbiór osobisty
+editor manage_options=0 manage_woocommerce=0 edit_posts=1
+customer manage_options=0 manage_woocommerce=0 edit_posts=0
+shop_manager manage_options=0 manage_woocommerce=1 edit_posts=1

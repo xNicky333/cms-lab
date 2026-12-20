@@ -1,0 +1,6 @@
+Module headers already enabled
+No syntax errors detected in wp-config.php
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.18.0.3. Set the 'ServerName' directive globally to suppress this message
+Syntax OK
+ Container cms-lab-wordpress-1 Restarting 
+ Container cms-lab-wordpress-1 Started 

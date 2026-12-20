@@ -1,0 +1,3 @@
+Pierwsze wejście bez interakcji. Cookies: brak
+Próby połączeń ze źródłami poza sklepem: brak
+Po dodaniu do koszyka. Cookies: woocommerce_items_in_cart, woocommerce_cart_hash, wp_woocommerce_session_*

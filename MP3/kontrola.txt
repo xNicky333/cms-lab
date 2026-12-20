@@ -1,0 +1,6 @@
+/ 200
+/sklep/ 200
+/kontakt/ 200
+/wp-config.php 403
+/xmlrpc.php 403
+/wp-content/uploads/sky-placeholder.php 403

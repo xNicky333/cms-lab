@@ -1,0 +1,8 @@
+Czas odtworzenia SQL i plików: 11 s
+post_type	count(*)
+product	6
+product_variation	4
+id	total_amount	tax_amount	status
+230	57.99000000	2.00000000	wc-processing
+231	21.60000000	1.60000000	wc-processing
+Pliki WooCommerce: OK

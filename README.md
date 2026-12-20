@@ -90,3 +90,29 @@ Pojedynczy wpis (np. /informacje-dla-poczatkujacych/): templates/single.html
 Pojedyncza strona (np. /kontakt/, /polityka-prywatnosci/): templates/page.html
 Archiwum (np. /category/...): templates/archive.html
 Błąd 404 (np. /nieistniejaca-strona): templates/404.html
+
+## Użycie AI w SkyTech FPV
+
+Sześć wizualizacji produktów wygenerowano w OpenAI ImageGen. Każda ma widoczny podpis na stronie głównej, w katalogu i na karcie produktu, w zależności od miejsca wyświetlenia. Opisy alternatywne mówią, co przedstawiają zdjęcia. Polecenia i pliki źródłowe znajdują się w katalogu MP3. Codex pomógł przygotować opisy produktów i kod strony głównej. Paleta pochodzi z projektu MP1.
+
+## Weryfikacja L01–L05
+
+- L01. Dotychczasowy WordPress w Codespaces, opis firmy, persony oraz mapa witryny.
+- L02. Statyczna strona główna z jednym H1 i CTA. Trzy oryginalne opinie przywrócono jako bloki Cytat w Kolumnach. Baner i przycisk zapisano również jako niezależny wzorzec. Aktualności mają trzy wpisy przypisane do kategorii Nowości i Poradniki. Stopka prowadzi do Kontaktu i polityki prywatności.
+- L03. Paleta z MP1. Sprawdzono szerokość 375 px, fokus formularza i axe-core na stronie głównej oraz Kontakcie. Przywrócony formularz CF7 ma etykiety, autocomplete, obowiązkowe pola, ochronę honeypot i niezaznaczone potwierdzenie zapoznania się z polityką. Sprawdzono trzy komunikaty walidacji. Aby sprawdzić dostarczenie wiadomości, środowisko wymaga działającej konfiguracji poczty.
+- L04. W repozytorium pozostaje motyw blokowy mojafirma z częściami nagłówka i stopki oraz szablonami index, single, page, archive i 404. Sam sklep działa na motywie potomnym z L05.
+- L05. MF Child używa Twenty Twenty-One. Szablon page-o-nas.php, hooki z tłumaczeniami oraz style „Karta” i „Z cieniem” pozostają w motywie potomnym. W jego nagłówku nazwa witryny jest linkiem bez nagłówka H1. Dzięki temu strona główna ma jeden H1 w banerze.
+
+Wyniki są w MP3/dostepnosc-przed.txt, MP3/dostepnosc-po.txt i MP3/weryfikacja-l02-l03.txt. Poza formularzem zakres nie obejmował zadań rozszerzonych L01–L05 ani zadań Trend.
+
+## Uzupełnienie MP3
+
+Zachowano projekt autora z MP1 i MP2 oraz aktualny wygląd. Port sklepu 8080 pozostaje prywatny. Przed zmianami wykonano kopię bazy, projektu i konfiguracji z 20.12.2026 09:47 UTC. Kopia jest w prywatnym katalogu Codespace i na komputerze autora. Archiwa z bazą i konfiguracją nie należą do paczki do oddania.
+
+- **L06.** WooCommerce, 6 produktów, 3 kategorie, 4 warianty, stawki 23/8/5%, kurier 15,99 zł i bezpłatny odbiór. Zamówienia 230 i 231 potwierdzają oba warianty dostawy. W teście kuponu PILOT10 gogle za 399 zł otrzymały rabat 39,90 zł. Cena produktu po rabacie wynosi 359,10 zł. Nie potwierdzono historii ceny Start 75 z 30 dni.
+- **L07.** WordPress zaktualizowano do 7.1.5, klucze i sole zmieniono w 8 definicjach, a nieaktywne Akismet i Hello Dolly odłożono poza instalację. Zachowano motyw blokowy i motyw potomny z MP2. Z kopii uruchomiono odrębne WordPress i MariaDB. Odtworzono stronę główną, sklep oraz oba zamówienia. Czas do weryfikacji wyniósł 38 s. Dwie kopie są wykonane. Trzecia kopia poza tymi lokalizacjami i harmonogram retencji pozostają w planie 3-2-1. Two Factor i limit prób są dostępne, a sparowania TOTP i testu faktycznej blokady nie potwierdzono.
+- **L08.** Pasywny ZAP objął po jednym zwykłym odczycie strony głównej, sklepu i kontaktu. Pliki zap-pasywny-przed.json i zap-pasywny.json pozwalają porównać wyniki. Zniknęły dwa alerty o publicznej wersji Apache po ustawieniu ServerTokens Prod. Ukrycie numeru nie jest poprawką pakietu. Raport odnotowuje aktualny numer pakietu Debiana, a alertów wersji nie potwierdzono jako podatności. ZAP nadal wskazuje CSP w trybie raportowania i brak rozpoznanego tokenu w publicznym formularzu. Ocena formularza pozostaje otwarta. Zweryfikowano certyfikat bramy TLS i nagłówek HSTS na odpowiedzi Apache za proxy. Właściciel zamówienia ma uprawnienie view_order, a drugi klient nie. Jest to test reguły w WordPressie.
+- **Prywatność.** Po wyłączeniu WooCommerce Order Attribution świeża przeglądarka nie otrzymała cookies na czterech sprawdzonych stronach. Dopiero dodanie produktu zakłada cookies sesji i koszyka. WP-CLI potwierdził obecność procedur eksportu i kasowania danych. Nie uruchomiono procesu kasowania.
+- **Formularz.** Potwierdzono wysłanie formularza i odbiór w lokalnym Mailpit. Dowód znajduje się w poczta-test.txt. Nie skonfigurowano dostarczania do zewnętrznej skrzynki. Lokalny test i log wystarczają do weryfikacji.
+
+Źródła techniczne są w dokumentacji [pasywnego ZAP](https://www.zaproxy.org/docs/desktop/addons/passive-scanner/job-pscanwait/) i [Mailpit](https://mailpit.axllent.org/docs/api-v1/).

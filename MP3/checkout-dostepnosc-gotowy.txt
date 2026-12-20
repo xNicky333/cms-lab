@@ -1,0 +1,3 @@
+axe checkout []
+Fokus pól [["email",true,"solid"],["SPAN",true,"solid"],["checkbox-control-0",true,"solid"],["radio-control-0-flat_rate:1",true,"solid"],["radio-control-wc-payment-method-options-cod",true,"solid"],["checkbox-control-1",true,"solid"],["DIV",true,"solid"],["BUTTON",true,"solid"]]
+viewport [ 390, 390 ]

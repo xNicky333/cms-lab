@@ -2,10 +2,10 @@
 Contributors: nilovelez
 Tags: honeypot, antispam, anti-spam, spam, contact form 7
 Requires at least: 6.5
-Tested up to: 7.1
-Requires PHP: 7.4
+Tested up to: 7.2
+Requires PHP: 8.2
 Requires Plugins: contact-form-7
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -114,6 +114,10 @@ Since version 2.1.1, Honeypot for Contact Form 7 has grown into a wider set of t
 2. Honeypot form tag settings in the CF7 editor
 
 == Changelog ==
+
+= 1.0.3 =
+* Tested with WordPress 7.2 and Contact Form 7 6.2.6. No code changes were needed: the changes in these releases do not affect the honeypot field, the time check, the form-tag generator or the settings page.
+* The minimum PHP version is now 8.2. PHP 7.4, 8.0 and 8.1 no longer receive security updates, and Contact Form 7 already requires PHP 8.3 since version 6.2.
 
 = 1.0.2 =
 * Tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1. No code changes were needed: the changes in these releases do not affect the honeypot field, the time check, the form-tag generator or the settings page.
@@ -229,6 +233,9 @@ Small update for W3C compliance.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+Tested with WordPress 7.2 and Contact Form 7 6.2.6. Now requires PHP 8.2 or later.
 
 = 1.0.2 =
 Tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1. No functional changes.

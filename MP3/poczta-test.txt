@@ -1,0 +1,4 @@
+CF7 mail_sent Twoja wiadomość została wysłana. Dziękujemy!
+Dostarczono do Mailpit: SKY-20261220T095003Z-6128
+Odbiorca: kontakt@skytech.example
+Reply-To: tester@skytech.example

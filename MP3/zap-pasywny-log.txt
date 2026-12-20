@@ -1,0 +1,38 @@
+Found Java version 17.0.21.1
+Available memory: 7941 MB
+Using JVM args: -Xmx1985m
+1388 [main] INFO  org.parosproxy.paros.Constant - Copying default configuration to /home/zap/.ZAP/config.xml
+1775 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/session
+1776 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/dirbuster
+1776 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/fuzzers
+1777 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/plugin
+Dec 20, 2026 9:55:06 AM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+Job requestor set url = http://wordpress/
+Job requestor set method = GET
+Job requestor set headers = [X-Forwarded-Proto: https]
+Job requestor set responseCode = 200
+Job requestor set url = http://wordpress/sklep/
+Job requestor set method = GET
+Job requestor set headers = [X-Forwarded-Proto: https]
+Job requestor set responseCode = 200
+Job requestor set url = http://wordpress/kontakt/
+Job requestor set method = GET
+Job requestor set headers = [X-Forwarded-Proto: https]
+Job requestor set responseCode = 200
+Job passiveScan-wait set maxDuration = 2
+Job report set template = traditional-json
+Job report set reportDir = /zap/wrk/report
+Job report set reportFile = zap-pasywny
+Job report set reportTitle = SkyTech FPV — kontrola pasywna
+Job requestor started
+Job requestor requesting URL http://wordpress/
+Job requestor requesting URL http://wordpress/sklep/
+Job requestor requesting URL http://wordpress/kontakt/
+Job requestor finished, time taken: 00:00:00
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:04
+Job report started
+Job report generated report /zap/wrk/report/zap-pasywny.json
+Job report finished, time taken: 00:00:00
+Automation plan succeeded!

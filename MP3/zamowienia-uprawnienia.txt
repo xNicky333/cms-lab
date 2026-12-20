@@ -1,0 +1,2 @@
+Właściciel zamówienia 230 może je wyświetlić: tak
+Drugi klient może wyświetlić zamówienie 230: nie
